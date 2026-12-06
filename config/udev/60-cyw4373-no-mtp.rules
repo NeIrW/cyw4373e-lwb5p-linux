@@ -1,0 +1,1 @@
+ACTION=="add|bind", SUBSYSTEM=="usb", ATTR{idVendor}=="04b4", ENV{MTP_NO_PROBE}="1"
