@@ -29,7 +29,7 @@
 #include "btrtl.h"
 #include "btmtk.h"
 
-#define VERSION "0.8-cyw4373e"
+#define VERSION "99.0.8"
 
 static bool disable_scofix;
 static bool force_scofix;
